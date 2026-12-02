@@ -1,12 +1,12 @@
 He leído la política de uso de IA de la asignatura.
 
-# Declaración de uso de IA · Lab 6 · E0NN
+# Declaración de uso de IA · Lab 7 · E0NN
 
 <!--
 CÓMO SE RELLENA (léelo y borra este comentario si quieres; el script de evaluación lo ignora)
 - La PRIMERA línea es obligatoria y no se toca: «He leído la política de uso de IA de la asignatura.»
-- Copia este archivo como docs/bitacora/lab6-ia.md (junto a lab6-respuestas.md) y pon tu código en el título.
-  Cada laboratorio tiene el suyo: en el Lab 7 será docs/bitacora/lab7-ia.md.
+- Copia este archivo como docs/bitacora/lab7-ia.md (junto a lab7-respuestas.md) y pon tu código en el título.
+  Cada laboratorio tiene el suyo: el del Lab 6 (lab6-ia.md) no se toca.
 - Si NO has usado IA: deja solo la línea «No he usado IA.» y borra la entrada de ejemplo.
 - Si la has usado: borra la línea «No he usado IA.» y escribe UNA entrada por cada uso, con los 7 campos.
   Un campo vacío es una entrada incompleta (D3: −0,5 por entrada).
@@ -18,19 +18,19 @@ CÓMO SE RELLENA (léelo y borra este comentario si quieres; el script de evalua
   dices para qué lo usaste y adjuntas aquí el código y el prompt LITERAL.
 -->
 
-No he usado IA.
+
 
 ## Entrada 1
-- **Herramienta:** 
+- **Herramienta:** Gemini
 - **Prompt (literal, copiado tal cual):**
 ```text
-
+Vamos a hacer juntos el Laboratorio 7 de Administración de Bases de Datos (UCAM, Oracle AI Database 26ai). Quiero que actúes como tutor técnico paso a paso: dime exactamente qué hacer en cada parte de forma rápida, ordenada y eficiente, pero explicándome el porqué de cada paso para entenderlo de verdad (sin dar conceptos por sabidos). Todos los comandos y commits los ejecuto yo desde mi terminal.
 ```
-- **Código recibido (el fragmento, o la ruta del archivo donde está):**
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** No aplica
 ```sql
 
 ```
-- **Dónde lo usé (parte, script o pregunta):** 
-- **Propósito (para qué lo necesitaba):** 
-- **Qué hace (con mis palabras; línea a línea si es SQL corto):** 
-- **Evidencia de ejecución (archivo de docs/bitacora/lab6/evidencia con mi cabecera):** 
+- **Dónde lo usé (parte, script o pregunta):** Partes A-H(guía paso a paso y comprensión de salidas.)
+- **Propósito (para qué lo necesitaba):** apoyo como tutor técnico para entender el porqué de los pasos de la práctica, y para mejorar eficiencia.
+- **Qué hace (con mis palabras; línea a línea si es SQL corto):**  No aplica
+- **Evidencia de ejecución (archivo de docs/bitacora/lab7/evidencia con mi cabecera):** No aplica
