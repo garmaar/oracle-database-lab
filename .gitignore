@@ -6,3 +6,4 @@ backups/
 *.dbf
 *.trc
 scripts/t6/salidas/
+scripts/t8/salidas/
